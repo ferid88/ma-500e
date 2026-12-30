@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": { "build": "esbuild car3d.js --bundle --minify --format=iife --legal-comments=none --outfile=../app/static/vendor/car3d.bundle.js" },
+  "devDependencies": { "esbuild": "^0.28.2", "three": "^0.188.0" }
+}

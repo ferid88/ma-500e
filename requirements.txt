@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+webauthn
+py-uconnect==1.0.9
+keyring

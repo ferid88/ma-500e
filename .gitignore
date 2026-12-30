@@ -1,0 +1,9 @@
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+*.pem
+.env
+node_modules/
+web/package-lock.json
+app/static/local/
